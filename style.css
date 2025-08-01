@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  background: black;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-direction: column;
+}
+
+#tela-inicial {
+  text-align: center;
+}
+
+#btnPlay {
+  background-color: #ff0040;
+  color: white;
+  border: none;
+  padding: 20px 40px;
+  font-size: 24px;
+  font-weight: 700;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 0 10px #ff0040;
+  transition: all 0.3s ease;
+  font-family: 'Poppins', sans-serif;
+}
+
+#btnPlay:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #ff0040;
+}
+
+.letra-central {
+  text-align: center;
+  font-size: 38px;
+  font-weight: 700;
+  max-width: 90%;
+  line-height: 1.6;
+  text-shadow: 3px 3px 8px #ff0040;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}

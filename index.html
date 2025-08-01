@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Letra - Amiga</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+<body>
+
+  <!-- Botão de Início -->
+  <div id="tela-inicial">
+    <button id="btnPlay">▶️ Tocar Música</button>
+  </div>
+
+  <!-- Letra -->
+  <div class="letra-central" style="display: none;">
+    <span id="texto-digitando"></span>
+  </div>
+
+  <!-- Música -->
+  <audio id="musica" src="amiga (online-audio-converter.com).mp3"></audio>
+
+  <script>
+    const texto = `Amiga, deve ser difícil ser você\nNo espelho, até você deve se querer\nGostosa, toda linda nesse batonzão vermelho\nConta aqui pra gente como é`;
+    const btn = document.getElementById('btnPlay');
+    const letra = document.querySelector('.letra-central');
+    const audio = document.getElementById('musica');
+    const textoElemento = document.getElementById('texto-digitando');
+
+    let i = 0;
+
+    function digitar() {
+      if (i < texto.length) {
+        textoElemento.innerHTML += texto[i] === "\n" ? "<br>" : texto[i];
+        i++;
+        setTimeout(digitar, 90); // velocidade da digitação
+      }
+    }
+
+    btn.addEventListener('click', () => {
+      document.getElementById('tela-inicial').style.display = 'none';
+      letra.style.display = 'block';
+      audio.play();
+      digitar();
+    });
+  </script>
+
+</body>
+</html>
